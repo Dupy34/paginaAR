@@ -1,62 +1,84 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-<title>modelo base</title>
+<meta charset="utf-8">
+<title>Menú Three.js</title>
+
 <style>
 body {
-margin:0;
-overflow: hidden;
-font-family: Arial;
+    font-family: Arial;
+    background: #111;
+    color: white;
+    margin: 0;
 }
-/*generamos el panel de usuario*/
-#panel{
-position: absolute;
-top: 10px;
-left: 10px;
-padding: 10px;
-background: rgba( Irgb(255, 255, 255), rgb(0, 131, 0), ■rgb(255, 255, 255));
-border-radius: 12px;
-width: 200px;
-color: Irgb(255, 255, 255);
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
 }
-#panel label{
-font-size: 16px;
-margin-top: 5;
+
+h1 {
+    text-align: center;
 }
-#panel input{
-width: 100%;
-margin-bottom: 10px;
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
 }
-#panel boton{
-width: 100%;
-margin-top: 5px;
-padding: 6;
-border: none;
-border-radius: 6px;
-cursor: pointer;
+
+a {
+    display: block;
+    padding: 15px;
+    background: #1e1e1e;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.2s;
 }
+
+a:hover {
+    background: #2ecc71;
+    color: black;
+}
+
 </style>
 </head>
+
 <body>
-<!--generamos UI-->
-<div id="panel">
-<!--panel para cambio de colores del cubo-->
-<label>Color de cubos</label>
-<input type="color" id="cuboColor" value="FFFFFF">
-<!--panel para cambios de iluminación-->
-<label>Luces</label>
-<input type="range" id="pointLight" min="0" max="3" step="0.1" value="1"> 
-<!--rotación animación-->
-<labe>Animación</labe>
-<button id="rotate">Desactivar/activar</button>
+
+<div class="container">
+    <h1> Proyectos Three.js</h1>
+
+    <div class="menu">
+
+        <a href="/cubitos.html">
+             Cubos con UI (color, luz y rotación)
+        </a>
+
+        <a href="/newmodel.html">
+                Mas cubos
+        </a>
+
+        <a href="arbolito.html">
+                Escena del arbolito
+        </a>
+
+        <a href="/parque.html">
+             Escena del parque
+        </a>
+
+        <a href="/slime.html">
+             Visor de modelo GLB (Slime)
+        </a>
+
+        <a href="/arfinal.html">
+             Experiencia AR – colocar cubos
+        </a>
+
+    </div>
 </div>
 
-<!--librerias-->
-<script src="js/three.min.js"></script>
-<script src="js/GLTFLoader.js"></script>
-<script src="js/jsm/"></script> <!--correccion de mala escritura--> <!--threejs -->
-<script src="apps/ar-final.js"></script>
 </body>
 </html>

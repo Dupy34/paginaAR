@@ -38,7 +38,7 @@ scene.add(cubo);
 const tronco = new THREE.BoxGeometry (0.7, 1.5, 0.7);
 const maTronco = new THREE.MeshStandardMaterial({color: 0x592200});
 const troncoMesh = new THREE.Mesh (tronco, maTronco);
-scene.add(tronco);
+scene.add(troncoMesh);
 //contruimos pino
 const puntaArbol = arbolNivel(0, 4);
 const medioArbol = arbolNivel(1.5, 3);
@@ -65,5 +65,5 @@ animate();
 window.addEventListener('resize', () => {
 camera.aspect = window.innerWidth/window.innerHeight;
 camera.updateProjectionMatrix();//camera. Update y debe de ser camara.update  
-renderer.setSize(window.innerWidth. window.innerHeight);
+renderer.setSize(window.innerWidth, window.innerHeight);
 });
